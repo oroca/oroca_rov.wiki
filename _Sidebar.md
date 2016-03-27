@@ -3,6 +3,10 @@ OROCA ROV
 * [[팀원]] 
 * [[작업일지]]
 
+ROV Study
+* [[OpenROV Arduino]]
+
+
 ROV 만들기
 * [[시스템 구성]]
 * [[하드웨어]]
