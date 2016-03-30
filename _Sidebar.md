@@ -2,6 +2,7 @@
  * [[Summary|Home]] 
  * [[History]]
  * [[Environment|개발환경]] 
+ * [[Configuration]] 
 
 ###### H/W | 하드웨어
  * [[프레임|3D모델]]
