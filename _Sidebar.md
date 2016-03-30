@@ -5,10 +5,12 @@ Oroca ROV
 
 
 개발과정 | Development Process
-* [[시스템 구성]]
 * [[H/W - 하드웨어]]
+**
 * [[F/W - 펌웨어]]
+** [[모터]]
 * [[S/W - 소프트웨어]]
+**
 * [[Daily Log - 일지]]
 
 
