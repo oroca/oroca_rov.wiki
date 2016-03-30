@@ -1,10 +1,10 @@
-Alt-H2 Oroca ROV
+Oroca ROV
 ##### * [[Summary|Home]] 
 ##### * [[History]]
 ##### * [[Environment]] 
 
 
-Alt-H2 개발과정 | Development Process
+개발과정 | Development Process
 ##### * [[H/W - 하드웨어]]
 ##### * [[F/W - 펌웨어]]
 ##### * [[S/W - 소프트웨어]]
