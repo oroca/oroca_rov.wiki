@@ -1,5 +1,5 @@
 Oroca ROV
-### * [[Summary]|[Home]] 
+### * [[Summary|Home]] 
 ### * [[History]]
 ### * [[Development Environment]] 
 
