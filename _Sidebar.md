@@ -1,14 +1,14 @@
 Oroca ROV
 ##### * [[Summary|Home]] 
 ##### * [[History]]
-##### * [[Environment]] 
+##### * [[Environment|개발환경]] 
 
 
 개발과정 | Development Process
-##### * [[H/W - 하드웨어]]
-##### * [[F/W - 펌웨어]]
-##### * [[S/W - 소프트웨어]]
-##### * [[Daily Log - 일지]]
+##### * [[H/W|하드웨어]]
+##### * [[F/W|펌웨어]]
+##### * [[S/W|소프트웨어]]
+##### * [[DailyLog|개발일지]]
 
 
 참고 자료
