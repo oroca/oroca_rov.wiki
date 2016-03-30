@@ -1,9 +1,8 @@
 Oroca ROV
 ### * [[Summary]] 
 ### * [[History]]
-### * [[Development Enviroment]] 
+### * [[Development Environment]] 
 
-## 
 
 개발과정 | Development Process
 ### * [[H/W - 하드웨어]]
