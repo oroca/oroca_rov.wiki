@@ -36,3 +36,4 @@
   - **펌웨어 변경 관련 참조 링크**
     
     - http://sgeorgiev.com/blog/tag/blheli/
+    - https://www.youtube.com/watch?v=kA2dBD9jSVo
