@@ -41,3 +41,4 @@
     - BLHeli 관련 : https://blhelisuite.wordpress.com/
     - BLHeli 소스 : https://github.com/bitdump/BLHeli
     - BLHeli 지원 보드 : https://github.com/bitdump/BLHeli/blob/master/Atmel/BLHeli%20supported%20Atmel%20ESCs.pdf
+    - ISP 핀번호 : http://dl.btc.pl/kamami_wa/hk_15202_2.pdf
