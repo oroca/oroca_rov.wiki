@@ -31,3 +31,8 @@
   * **ESC 펌웨어 변경**
    
     ESC는 기본적으로 단방향으로만 구동되어, 양방향 구동을 위해서는 ESC의 펌웨어를 변경해야한다. 관련 내용은 OpenROV 포럼에서 https://forum.openrov.com/t/specifications-openrov-2-8-kit-esc-units-3-units-one-for-each-motor/4170 와 같이 논의 되었었다. 펌웨어를 바꾸는 방법은 일단 https://forum.openrov.com/t/flashing-a-blank-atmega8-with-simonk-firmware/3125 를 참조하여 우리것도 바꿀수 있는지 검토가 필요하다.  
+
+
+  - **펌웨어 변경 관련 참조 링크**
+    
+    - http://sgeorgiev.com/blog/tag/blheli/
