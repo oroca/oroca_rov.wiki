@@ -37,3 +37,4 @@
     
     - http://sgeorgiev.com/blog/tag/blheli/
     - https://www.youtube.com/watch?v=kA2dBD9jSVo
+    - http://flitetest.com/articles/flashing-simonk-fw-with-arduino-uno
